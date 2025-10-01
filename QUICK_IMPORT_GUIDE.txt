@@ -1,0 +1,94 @@
+╔══════════════════════════════════════════════════════════════╗
+║          QUICK IMPORT GUIDE - VAPE PRODUCTS                  ║
+╚══════════════════════════════════════════════════════════════╝
+
+📁 SAMPLE FILE CREATED!
+   Location: vape_products_import_sample.xlsx
+   Contains: 3 vape products ready to import
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 PRODUCTS IN THE FILE:
+
+   1. Vape Pen Starter Kit (VapeX)
+      • Cost: $25.00 | Sale: $45.00
+      • Stock: 50 units
+      
+   2. Premium E-Liquid 60ml (CloudMaster)
+      • Cost: $12.50 | Sale: $22.00
+      • Stock: 100 units
+      
+   3. Replacement Coils Pack (VapeX)
+      • Cost: $8.00 | Sale: $15.00
+      • Stock: 75 units
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 HOW TO IMPORT (3 STEPS):
+
+   1. Open browser → http://127.0.0.1:8000/products
+   
+   2. Click "Choose file" → Select vape_products_import_sample.xlsx
+   
+   3. Click "Import" → Wait for success message
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ WHAT TO EXPECT:
+
+   ✓ "Products imported successfully" message
+   ✓ Total Products count: 8 → 11 (+3)
+   ✓ New products appear in the table
+   ✓ All vape products ready to sell
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📝 FILE STRUCTURE:
+
+   Sheet 1: Products Import
+   ┌─────────────────────────────────────────────────────┐
+   │ name | brand | sku | barcode | distributor_id | ... │
+   ├─────────────────────────────────────────────────────┤
+   │ Vape Pen Starter Kit | VapeX | VAPE-STARTER-... │
+   │ Premium E-Liquid 60ml | CloudMaster | VAPE-LIQ... │
+   │ Replacement Coils Pack | VapeX | VAPE-COILS-... │
+   └─────────────────────────────────────────────────────┘
+
+   Sheet 2: Instructions
+   • Complete import guide
+   • Available distributors list
+   • Column requirements
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔧 NEED TO CUSTOMIZE?
+
+   • Open the .xlsx file in Excel
+   • Edit any values in rows 2-4
+   • Keep column headers (row 1) unchanged
+   • Make sure SKU values stay unique
+   • Save and import
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❓ TROUBLESHOOTING:
+
+   Problem: "SKU must be unique"
+   Fix: Change SKU value to something new
+   
+   Problem: Products not appearing
+   Fix: Refresh page (F5) or clear cache
+   
+   Problem: Import fails
+   Fix: Check SAMPLE_FILE_README.md for details
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📞 HELP COMMANDS:
+
+   php artisan import:info     → Show distributor IDs
+   php artisan test:import     → Test import system
+   
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ THE FILE IS READY TO USE - JUST IMPORT IT! ✨
